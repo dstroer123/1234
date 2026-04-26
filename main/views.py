@@ -3,5 +3,8 @@ from django.shortcuts import render
 def home(request):
     return render(request, 'main/index.html')
 
-def login_view(request):
-    return render(request, 'main/login.html')
+def about(request):
+    return render(request, 'main/about.html')
+
+def contacts(request):
+    return render(request, 'main/contacts.html')
